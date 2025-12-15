@@ -1,0 +1,12 @@
+# Rapid Information Systems People:
+
+- Kumar Modi, Director
+- Steve Runyeard, Head of Development
+- Rob Leete, Business Development Manager
+- Salaheddin AbuEin, Junior developer, salaheddin.abuein@rapid-is.co.uk
+- Michael Wood, Junior developer
+
+# Many thanks to the humans behind:
+
+- PWABuilder https://www.pwabuilder.com/imageGenerator
+- And many others! :-)
